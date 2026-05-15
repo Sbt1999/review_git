@@ -1,13 +1,1 @@
-write down all the cli commands in cli repo
-
-write all the git commands in git repo
-
-
-create a repo -> name.txt
-
-
-and two branch
-
-cli.txt
-git.txt
-
+Shobhit Katiyar
